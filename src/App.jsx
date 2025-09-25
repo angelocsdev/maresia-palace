@@ -16,7 +16,9 @@ import academia1 from './assets/images/academia1.jpg';
 import familia1 from './assets/images/familia1.jpg';
 import piscina2 from './assets/images/piscina2.jpg';
 
-import hotel from '../public/hotel.svg'
+import hotel from '../public/hotel.svg';
+
+import logo from '../public/logo.png';
 
 function App() {
   const [user, setUser] = useState(null);
@@ -61,7 +63,7 @@ function App() {
               <>
                 {/* HOME */}
                 <section id="home" style={{ padding: '2rem' }}>
-                  <img id="logo-png" src="./public/logo.png" alt="logo-maresia-palace" />
+                  <img id="logo-png" src={ logo } alt="logo-maresia-palace" />
                   <h1>Bem-vindo ao Maresia Palace</h1>
                   <p>Seu refúgio de conforto e tranquilidade.</p>
                 </section>
