@@ -1,0 +1,85 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 1280px;
+  background-color: white;
+  
+}
+
+section {
+  margin: 10px;
+  border-radius: 20px;
+}
+#home {
+  display: flex;
+  color: white;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+  gap: 1rem;
+  background-image: url('../public/hotel.jpg');
+  background-size: cover;
+}
+
+#logo-png {
+  width: 200px;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#desconto {
+  display: flex;
+  padding: 15px;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  background-color: #181152;
+  margin-bottom: 0;
+}
+
+#about {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 1rem;
+  background-size: cover;
+  color: #fff;
+}
+
+#rooms {
+  background-color: white;
+  color: #333;
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}

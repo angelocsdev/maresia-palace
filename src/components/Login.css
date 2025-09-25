@@ -1,0 +1,36 @@
+.login-container {
+    margin: auto;
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    max-width: 1200px;
+    height: 80vh;
+    background-image: url(../../public/hotel.jpg);
+    background-size: cover;
+    border-radius: 25px;
+    color: white;
+}
+
+h2 {
+    padding: 50px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    display: flex;
+    padding: 10px 25px;
+}
+button {
+    background-color: #333;
+    color: white;
+    border: 1px solid rgba(0, 0, 0, 0.616);
+    padding: 10px;
+    border-radius: 8px;
+}

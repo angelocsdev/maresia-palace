@@ -1,0 +1,70 @@
+.room-cards-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 2rem 2rem;
+  background-color: #181152;
+  border-radius: 25px;
+}
+
+.cards-wrapper {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Firefox */
+}
+
+.cards-wrapper::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.room-card {
+  flex: 0 0 300px;
+  background: #f8f8f8;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+}
+
+.room-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: rgba(255, 255, 255, 0.616);
+  color: #333;
+  font-size: 1.5rem;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+}
+
+.scroll-btn.left {
+  left: 10px;
+}
+
+.scroll-btn.right {
+  right: 10px;
+}
+
+.scroll-btn:hover {
+  background: white;
+  color: #333;
+}
+
+@media (max-width: 460px) {
+  .room-card {
+    flex: 0 0 180px;
+  }
+}

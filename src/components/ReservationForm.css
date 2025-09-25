@@ -1,0 +1,68 @@
+.reservation-container {
+  margin: auto;
+  max-width: 1260px;
+  margin-bottom: 18px;
+  border: 0.5px solid rgba(129, 129, 129, 0.212);
+  padding: 5px;
+  background-image: url('../../public/hotel1.svg');
+  background-size: cover;
+  border-radius: 25px;
+}
+
+.reservation-form {
+  max-width: 400px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.reservation-form h2 {
+  text-align: center;
+  color: #333;
+  padding-bottom: 0;
+}
+
+.reservation-form img {
+  margin: auto;
+  margin-bottom: 1rem;
+}
+
+.reservation-form input,
+.reservation-form select {
+  padding: 0.75rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.reservation-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+}
+
+.reservation-form button {
+  padding: 0.75rem;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.reservation-form button:hover {
+  background-color: #555;
+}
+
+.reservation-success {
+  margin-top: 20px;
+  text-align: center;
+  color: green;
+  font-weight: bold;
+}
